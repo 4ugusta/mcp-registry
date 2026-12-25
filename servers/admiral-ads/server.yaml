@@ -1,0 +1,23 @@
+name: admiral-ads
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: marketing
+  tags:
+    - marketing
+    - advertising
+    - google-ads
+    - meta-ads
+    - remote
+about:
+  title: Admiral
+  description: Ask about your own Google Ads or Meta Ads account, from spend and search terms to keywords and alerts. Changes are filed as suggestions that you approve in Admiral.
+  icon: https://raw.githubusercontent.com/MeetAdmiral/admiral-claude-plugin/main/logo.png
+remote:
+  transport_type: streamable-http
+  url: https://api.meetadmiral.com/mcp
+oauth:
+  - provider: admiral-ads
+    secret: admiral-ads.personal_access_token
+    env: ADMIRAL_ADS_PERSONAL_ACCESS_TOKEN
